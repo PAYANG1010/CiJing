@@ -1,5 +1,7 @@
 # 词境 · CiJing
 
+![词境 · 智能标签、拼音纠错、本地词库](docs/cover.png)
+
 标签化中文输入法。针对不同创作和专业场景调整候选词，让专业词汇更容易打出来。
 
 [下载 Windows 测试版](https://github.com/PAYANG1010/CiJing/releases)
