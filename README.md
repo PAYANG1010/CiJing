@@ -6,6 +6,8 @@
 
 [下载 Windows 测试版](https://github.com/PAYANG1010/CiJing/releases)
 
+**QQ 群：1138834984**（用户交流、使用答疑与 Bug 反馈）
+
 ## 主要功能
 - 手动与自动标签、自定义标签集、词库管理。
 - 基于 Rime 的拼音输入、上下文联想、模糊音和误触纠错（例如 vhang → 张、长等候选）。
